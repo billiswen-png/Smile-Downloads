@@ -1,19 +1,32 @@
 # Smile 當沖｜Android 下載
 
-**[下載 Android 安裝檔（APK，53.9 MiB）](https://github.com/billiswen-png/Smile-Downloads/releases/download/v0.1.0-55/Smile-DayTrade-0.1.0-55-Android.apk)**
+**[下載 Android 正式版（APK，54.3 MiB）](https://github.com/billiswen-png/Smile-Downloads/releases/latest/download/Smile-DayTrade-Android.apk)**
 
-版本 0.1.0（第 55 版） · 2026-12-21 · 無需登入 GitHub
+版本 0.1.0（第 59 版） · 2026-12-27 · Android 7.0 以上
 
-使用 Android 手機開啟下載的 APK，依系統提示安裝。首次使用前請詳閱 App 內的使用說明與風險提示。下載安裝檔不會自動取得會員或行情權限。
+下載無須登入 GitHub。Smile 會員採邀請制，下載 APK 不會開通帳號或即時行情權限。首次使用前請詳閱 App 內的使用說明與風險提示。
 
-GitHub 在 Assets 下方自動列出的 ZIP 和 TAR.GZ 只包含下載說明。請選擇 `Smile-DayTrade-0.1.0-55-Android.apk` 安裝。
+## 安裝與更新
 
-## 核對檔案
+1. 請在 Android 手機開啟上方連結，下載並開啟 `Smile-DayTrade-Android.apk`。若使用版本頁面，請選擇 APK，ZIP 和 TAR.GZ 只有下載說明。
+2. 安裝過舊版的會員，請直接選「更新」以保留原資料。若系統要求先移除舊版，請停止操作並聯絡管理員。請勿解除安裝或清除 App 資料。
+3. 第 55 版及 Firebase 第 58 版使用者要改用正式版時，請先從本頁更新一次。第 59 版起會自動檢查正式版更新，也可以從「我的帳號」點「檢查更新」。下載後請依 Android 提示確認安裝，建議在暫停看盤時操作。
+4. 會員登入後，App 會向 Smile 回報安裝版本及更新狀態，供管理員協助處理更新問題。正式版無須連接 Firebase 受邀帳號。
 
-安裝檔大小為 56,558,428 位元組，SHA-256 校驗值如下。
+## 核對第 59 版
+
+[固定版本下載頁](https://github.com/billiswen-png/Smile-Downloads/releases/tag/v0.1.0-59) · 套件 `tw.smiledaytrade.app` · 56,903,116 位元組
+
+APK 的 SHA-256 校驗值
 
 ```text
-9ada9964c079ecb56c1bacab8973fbe83260ee14bb722bc3f74d74cdcebc07e9
+8b0e114d36a9cbf21d85f6dfbcd4d2b03177c09d6356a7575ad564c43b2078a2
+```
+
+Android 發行憑證的 SHA-256 指紋
+
+```text
+61a5a87a24d9a96baa7f81a3c92f866f5f75cc475c77e18764a91137e43845be
 ```
 
 ## 使用聲明
